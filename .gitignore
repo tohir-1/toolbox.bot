@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+*.db
+*.db-journal
+storage/temp/*
+!storage/temp/.gitkeep
+storage/exports/*
+!storage/exports/.gitkeep
+logs/
+*.log
+.DS_Store
+coverage/
+.idea/
+.vscode/
+*.zip

@@ -1,0 +1,32 @@
+{
+  "name": "toolbox-uz-bot",
+  "version": "1.0.0",
+  "description": "ToolBox UZ — Professional Telegram Bot with useful tools, AI, XP, referral system",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "db:init": "node src/database/init.js"
+  },
+  "keywords": ["telegram", "bot", "toolbox", "uzbekistan", "telegraf"],
+  "author": "ToolBox UZ",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.1",
+    "pino": "^9.6.0",
+    "pino-pretty": "^13.0.0",
+    "sharp": "^0.33.5",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "uuid": "^11.0.5",
+    "file-type": "^19.6.0",
+    "mime-types": "^2.1.35"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
